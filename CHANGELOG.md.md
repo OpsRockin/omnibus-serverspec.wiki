@@ -1,6 +1,9 @@
 ## Changelog of omnibus-serverspec
 
+[![Package repository](https://img.shields.io/badge/install%20via-packagecloud.io-green.svg?style=flat-square)](https://packagecloud.io/omnibus-serverspec/serverspec)
+
 rarely
+
 ### serverspec_2.7.1-2
 
 - ruby 2.1.5
