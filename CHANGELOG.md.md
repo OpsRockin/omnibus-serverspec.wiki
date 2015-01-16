@@ -4,6 +4,17 @@
 
 rarely
 
+### serverspec-2.7.1-44
+
+```
+{
+  "serverspec": "2.7.1",
+  "specinfra": "2.11.5",
+  "infrataster": "0.2.1",
+  "winrm ": "1.2.0"
+}
+```
+
 ### serverspec_2.7.1-2
 
 - ruby 2.1.5
