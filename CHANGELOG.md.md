@@ -4,6 +4,16 @@
 
 rarely
 
+### serverspec-2.7.1-45
+
+```
+{
+  "serverspec": "2.7.1",
+  "specinfra": "2.11.6",
+  "infrataster": "0.2.2"
+}
+```
+
 ### serverspec-2.7.1-44
 
 ```
