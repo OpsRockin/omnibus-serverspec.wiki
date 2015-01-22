@@ -10,7 +10,8 @@ rarely
 {
   "serverspec": "2.7.1",
   "specinfra": "2.11.6",
-  "infrataster": "0.2.2"
+  "infrataster": "0.2.2",
+  "winrm": "1.3.0"
 }
 ```
 
