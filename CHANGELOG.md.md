@@ -4,6 +4,17 @@
 
 rarely
 
+### serverspec-2.7.2-47
+
+```
+{
+  "serverspec": "2.7.2",
+  "specinfra": "2.11.8",
+  "infrataster": "0.2.2",
+  "winrm": "1.3.0"
+}
+```
+
 ### serverspec-2.7.1-45
 
 ```
