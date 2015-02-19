@@ -4,6 +4,20 @@
 
 rarely
 
+### serverspec-2.8.2-133
+
+- Ruby 2.2.0
+
+```
+{
+  "serverspec": "2.8.2",
+  "specinfra": "2.14.2",
+  "infrataster": "0.2.4",
+  "docker_api": "1.19.0",
+  "winrm": "1.3.0"
+}
+```
+
 ### serverspec-2.8.2-77
 
 ```
