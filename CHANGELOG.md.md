@@ -7,6 +7,8 @@ rarely
 ### serverspec-2.8.2-133
 
 - Ruby 2.2.0
+    - Rubygems 2.4.5
+    - bundler 1.8.2
 
 ```
 {
