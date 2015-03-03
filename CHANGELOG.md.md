@@ -4,6 +4,12 @@
 
 rarely
 
+### serverspec-2.9.1-150
+
+- Ruby 2.2.1
+    - Rubygems 2.4.6
+    - bundler 1.8.3
+
 ### serverspec-2.8.2-133
 
 - Ruby 2.2.0
